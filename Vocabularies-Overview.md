@@ -4,7 +4,7 @@ To address right away the elephant in the room, in the world of Linked Data, voc
 
 For a quick first experience, you can go through our __quickstart vocabulary tutorial__: 
 - [create a vocabulary](/developers/vocabularies/create/quickstart), 
-- [publish it on your Pod](/developers/vocabularies/publish/quickstart),
+- [publish it on your Pod](Publish-your-vocabulary-on-your-Pod),
 - [describe some data](/developers/vocabularies/use/quickstart),
 - and [get coding](/developers/vocabularies/code/quickstart).
 
