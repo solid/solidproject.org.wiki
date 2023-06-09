@@ -3,8 +3,8 @@ One of the core ideas behind solid is to make __data__ independent from __applic
 To address right away the elephant in the room, in the world of Linked Data, vocabularies can also be called ontologies. Don't be afraid by this: as far as we are concerned, an ontology is just a vocabulary used to describe data.
 
 For a quick first experience, you can go through our __quickstart vocabulary tutorial__: 
-- [create a vocabulary](How-to-create-your-own-vocabulary), 
-- [publish it on your Pod](Publish-your-vocabulary-on-your-Pod),
+- [create a vocabulary](Quickstart-How-to-create-your-own-vocabulary), 
+- [publish it on your Pod](Quickstart-Publish-your-vocabulary-on-your-Pod),
 - [describe some data](/developers/vocabularies/use/quickstart),
 - and [get coding](/developers/vocabularies/code/quickstart).
 
