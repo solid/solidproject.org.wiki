@@ -11,6 +11,6 @@ For a quick first experience, you can go through our __quickstart vocabulary tut
 For a more in-depth tutorial, if you have an idea for an app, you can go through the following steps:
 - First, look into [well-known vocabularies](/developers/vocabularies/well-known): maybe you don't need to build your own
 - Second, you might want to [search vocabulary catalogues](/developers/vocabularies/discover) for more specific vocabularies. Again, the purpose here is as much as possible to avoid each app coming with a new vocabulary. Using existing vocabularies for concepts that are already described will make interoperability easier
-- Once you are sure that you need it, [build your own vocabulary](/developers/vocabularies/create)
-- If you want your vocabulary to be reused, [publish it](/developers/vocabularies/publish), along with associated artifacts
+- Once you are sure that you need it, [build your own vocabulary](How-to-create-your-own-vocabulary)
+- If you want your vocabulary to be reused, [publish it](Publish-your-vocabulary-on-your-Pod), along with associated artifacts
 - Finally, learn how to build your app using your vocabulary in your code (tutorial under construction)!
