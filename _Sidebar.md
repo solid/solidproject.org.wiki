@@ -9,6 +9,8 @@
 
 * **Discover**
    * [Well-known vocabularies](Discover-Well-known)
-   * [Publish your vocabulary on your Pod](Quickstart-Publish-your-vocabulary-on-your-Pod)
-   * [Describe data](Quickstart-Describe-data)
-   * [Code with your vocabulary](Quickstart-artifacts)
+   * [Common vocabularies](Discover-common)
+   * [Vocabularies describing technical standars]()
+   * [Core vocabularies for Linked Data]()
+   * [Vocabularies essential to Solid]()
+   * [Discover new vocabularies]()
