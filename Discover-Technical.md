@@ -27,6 +27,7 @@
 - iana: https://www.w3.org/ns/iana/media-types/
 
 <h1 id="xsd">XML Schema</h1>
+
 - xsd: http://www.w3.org/2001/XMLSchema#
 
-[Back to the vocabularies index](/Discover-well-known)
+[Back to the vocabularies index](Discover-Well-known)
