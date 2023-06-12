@@ -5,7 +5,7 @@ To address right away the elephant in the room, in the world of Linked Data, voc
 For a quick first experience, you can go through our __quickstart vocabulary tutorial__: 
 - [create a vocabulary](Quickstart-How-to-create-your-own-vocabulary), 
 - [publish it on your Pod](Quickstart-Publish-your-vocabulary-on-your-Pod),
-- [describe some data](/developers/vocabularies/use/quickstart),
+- [describe some data](Quickstart-Describe-data),
 - and [get coding](/developers/vocabularies/code/quickstart).
 
 For a more in-depth tutorial, if you have an idea for an app, you can go through the following steps:
