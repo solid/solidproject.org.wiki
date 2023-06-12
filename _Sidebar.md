@@ -9,7 +9,7 @@
 
 * **Discover**
    * [Well-known vocabularies](Discover-Well-known)
-   * [Common vocabularies](Discover-common)
+   * [Common vocabularies](Discover-Common-Vocabularies)
    * [Vocabularies describing technical standars]()
    * [Core vocabularies for Linked Data]()
    * [Vocabularies essential to Solid]()
