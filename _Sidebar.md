@@ -11,6 +11,6 @@
    * [Well-known vocabularies](Discover-Well-known)
    * [Common vocabularies](Discover-Common-Vocabularies)
    * [Vocabularies describing technical standards](Discover-Technical)
-   * [Core vocabularies for Linked Data]()
+   * [Core vocabularies for Linked Data](Discover-Core-vocabularies-for-Linked-Data)
    * [Vocabularies essential to Solid](Discover-Vocabularies-essential-to-solid)
    * [Discover new vocabularies]()
