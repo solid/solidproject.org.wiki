@@ -35,4 +35,4 @@ RDFS enables to build hierarchies of concepts by introducing the notion of [rdfs
 
 # <a id='owl'/> OWL
 
-[Back to the vocabularies index](/developers/vocabularies/well-known)
+[Back to the vocabularies index](Discover-Well-known)
