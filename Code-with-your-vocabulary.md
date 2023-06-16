@@ -1,3 +1,5 @@
+> Note:: The following content has been ported from solidproject.org
+
 In this part of the tutorial, we will build on the [quickstart version](https://solidproject.org/assets/misc/tutorials/quickstart-obelisk.ttl) of the Obelisk vocabulary to develop a simple JavaScript application that answers the question: "Is this person an obelisk sculptor ?"
 
 ## The artifact generator
