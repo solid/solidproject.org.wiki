@@ -1,3 +1,5 @@
+> The following content has been ported from solidproject.org
+
 To share your vocabulary across different apps, the best way is to **make it
 publicly available online**. One easy way of publishing your vocabulary is
 **putting it in your Pod**. For instance, the obelisk vocabulary is published on
@@ -19,4 +21,4 @@ depending on it would break. In our
 [advanced tutorial](/developers/vocabularies/publish), we'll detail
 how to get a nice IRI, one that can be as **permanent** as possible.
 
-Next step: [use your vocabulary to describe some data](/developers/vocabularies/use/quickstart).
+Next step: [use your vocabulary to describe some data](Code-with-your-vocabulary).
