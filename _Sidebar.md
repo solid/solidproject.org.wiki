@@ -14,3 +14,6 @@
    * [Core vocabularies for Linked Data](Core-vocabularies-for-Linked-Data)
    * [Vocabularies essential to Solid](Vocabularies-essential-to-solid)
    * [Discover new vocabularies](Discover-new-vocabularies)
+
+* **Create**
+   * [Create your own vocabulary](Create-your-own-vocabulary)
