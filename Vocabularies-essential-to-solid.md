@@ -1,3 +1,5 @@
+> Note:: The following content has been ported from solidproject.org
+
 # <a id="acl"/> ACL
 
 ## Prefix and namespace
