@@ -1,4 +1,4 @@
-> Note:: Content has been ported from solidproject.org
+> Note:: The following content has been ported from solidproject.org
 
 # How to create your own vocabulary
 
