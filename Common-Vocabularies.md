@@ -1,3 +1,5 @@
+> Note:: The following content has been ported from solidproject.org
+
 # Vocabularies for the social Web
 
 <a id="foaf"/>
