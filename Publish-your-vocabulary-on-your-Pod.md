@@ -1,4 +1,4 @@
-> The following content has been ported from solidproject.org
+> Note:: The following content has been ported from solidproject.org
 
 To share your vocabulary across different apps, the best way is to **make it
 publicly available online**. One easy way of publishing your vocabulary is
