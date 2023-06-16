@@ -5,7 +5,7 @@
    * [How to create your own vocabulary](Quickstart-How-to-create-your-own-vocabulary)
    * [Publish your vocabulary on your Pod](Quickstart-Publish-your-vocabulary-on-your-Pod)
    * [Describe data](Quickstart-Describe-data)
-   * [Code with your vocabulary](Quickstart-artifacts)
+   * [Code with your vocabulary](Code-with-your-vocabulary)
 
 * **Discover**
    * [Well-known vocabularies](Well-known-vocabularies)
