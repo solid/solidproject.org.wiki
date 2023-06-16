@@ -1,3 +1,5 @@
+> Note:: The following content has been ported from solidproject.org
+
 The following vocabularies are essential, because they describe... vocabularies. Let's get meta for a moment.
 
 # <a id='rdf'/> RDF
