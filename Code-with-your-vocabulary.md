@@ -50,4 +50,4 @@ If you want to be recognised as an obelisk sculptor, you can uncomment line 35. 
 
 Congratulations, you are now familiar with what's in a vocabulary, and saw how to code using one.
 
-Next step: find out the [well-known vocabularies](/developers/vocabularies/well-known)
+Next step: find out the [well-known vocabularies](Well-known-vocabularies)
