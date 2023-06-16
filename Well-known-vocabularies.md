@@ -57,4 +57,4 @@ These vocabularies are the ones featured in the Solid standard.
 - [POSIX stat](/developers/vocabularies/well-known/solid#posix)
 - [User Interface (ui)](/developers/vocabularies/well-known/solid#ui)
 
-Your application requires a vocabulary that you did not find on this page? Maybe it's out there somewhere. Next, we see how to [discover vocabularies](/developers/vocabularies/discover).
+Your application requires a vocabulary that you did not find on this page? Maybe it's out there somewhere. Next, we see how to [discover vocabularies](Discover-new-vocabularies).
