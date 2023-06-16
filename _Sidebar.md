@@ -2,8 +2,8 @@
 * [Vocabularies Overview](Vocabularies-Overview)
 
 * **Quickstart**
-   * [How to create your own vocabulary](Quickstart-How-to-create-your-own-vocabulary)
-   * [Publish your vocabulary on your Pod](Quickstart-Publish-your-vocabulary-on-your-Pod)
+   * [How to create your own vocabulary](How-to-create-your-own-vocabulary)
+   * [Publish your vocabulary on your Pod](Publish-your-vocabulary-on-your-Pod)
    * [Describe data](Describe-data)
    * [Code with your vocabulary](Code-with-your-vocabulary)
 
