@@ -1,4 +1,8 @@
-> Note:: The following content has been ported from solidproject.org
+---
+
+**_Archived_**: _The following content has been ported from solidproject.org_
+
+---
 
 This page references vocabularies that are widely used, and that are likely to cover some aspects of your app:
 - [Common vocabularies](#common) are all-purpose vocabularies solving everyday life issues (for app development)
