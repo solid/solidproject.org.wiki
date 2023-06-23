@@ -21,3 +21,7 @@
    * [Improve your vocabulary(Archived)](Improve-your-vocabulary)
    * [NeOn, a vocabulary creation methodology (Archived)](NeOn,-a-vocabulary-creation-methodology)
    * [Describe data for Solid (Archived)](Describe-data-for-Solid)
+   * [Publish your vocabulary (Archived)](Publish-your-vocabulary)
+   * [Publish your vocabulary as RDF (Archived)](Publish-your-vocabulary-as-RDF)
+   * [Publish your vocabulary as code artifacts (Archived)](Publish-your-vocabulary-as-code-artifacts)
+
