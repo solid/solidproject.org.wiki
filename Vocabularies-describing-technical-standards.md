@@ -1,4 +1,8 @@
-> Note:: The following content has been ported from solidproject.org
+---
+
+**_Archived_**: _The following content has been ported from solidproject.org_
+
+---
 
 <h1 id="cert">certX509 Certificates (cert)</h1>
 
