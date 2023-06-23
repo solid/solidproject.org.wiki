@@ -1,6 +1,6 @@
 ---
 
-Archived: The following content has been ported from solidproject.org
+**_Archived_**: _The following content has been ported from solidproject.org_
 
 ---
 
