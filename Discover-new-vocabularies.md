@@ -1,4 +1,8 @@
-> Note:: The following content has been ported from solidproject.org
+---
+
+**_Archived_**: _The following content has been ported from solidproject.org_
+
+---
 
 Vocabularies aim at describing data from __(potentially very) specific domains__. Therefore, it is only normal that only a small portion of app use cases are covered by the few vocabularies we listed as [well-known vocabularies](/developers/vocabularies/well-known). However, for the sake of interoperability, creating new vocabularies each time you create a new app is also a bad idea: if someone already did the work, you don't want to re-invent the wheel, right?
 
