@@ -1,4 +1,4 @@
-**Vocabularies**
+**Vocabularies** (Archived)
 * [Vocabularies Overview](Vocabularies-Overview)
 
 * **Quickstart**
