@@ -1,4 +1,8 @@
-> Note:: The following content has been ported from solidproject.org
+---
+
+**_Archived_**: _The following content has been ported from solidproject.org_
+
+---
 
 Now that we have a vocabulary, let's use it to describe some real obelisk data! To this end, let us introduce the two most renowned obelisk sculptors of all time: [Vuittonluis](https://vuittonluis.solidcommunity.net/profile/card#me) and [G. Armani](https://garmani.solidcommunity.net/profile/card#me). If you look up their profiles, you'll notice that each of them describes himself as an [`obelisk:Sculptor`](http://w3id.org/obelisk/Sculptor):
 ```turtle
