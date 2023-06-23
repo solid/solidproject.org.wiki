@@ -17,3 +17,4 @@
 
 * **Create**
    * [Create your own vocabulary (Archived)](Create-your-own-vocabulary)
+   * [Vocabulary building best practices (Archived)](Vocabulary-building-best-practices)
