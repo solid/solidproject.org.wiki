@@ -1,4 +1,8 @@
-> Note:: The following content has been ported from solidproject.org
+---
+
+**_Archived_**: _The following content has been ported from solidproject.org_
+
+---
 
 # Vocabularies for the social Web
 
