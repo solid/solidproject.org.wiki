@@ -1,19 +1,19 @@
 **Vocabularies** (Archived)
-* [Vocabularies Overview](Vocabularies-Overview)
+* [Vocabularies Overview (Archived)](Vocabularies-Overview)
 
 * **Quickstart**
-   * [How to create your own vocabulary](How-to-create-your-own-vocabulary)
-   * [Publish your vocabulary on your Pod](Publish-your-vocabulary-on-your-Pod)
-   * [Describe data](Describe-data)
-   * [Code with your vocabulary](Code-with-your-vocabulary)
+   * [How to create your own vocabulary (Archived)](How-to-create-your-own-vocabulary)
+   * [Publish your vocabulary on your Pod (Archived)](Publish-your-vocabulary-on-your-Pod)
+   * [Describe data (Archived)](Describe-data)
+   * [Code with your vocabulary (Archived)](Code-with-your-vocabulary)
 
 * **Discover**
-   * [Well-known vocabularies](Well-known-vocabularies)
-   * [Common vocabularies](Common-Vocabularies)
-   * [Vocabularies describing technical standards](Vocabularies-describing-technical-standards)
-   * [Core vocabularies for Linked Data](Core-vocabularies-for-Linked-Data)
-   * [Vocabularies essential to Solid](Vocabularies-essential-to-solid)
-   * [Discover new vocabularies](Discover-new-vocabularies)
+   * [Well-known vocabularies (Archived)](Well-known-vocabularies)
+   * [Common vocabularies (Archived)](Common-Vocabularies)
+   * [Vocabularies describing technical standards (Archived)](Vocabularies-describing-technical-standards)
+   * [Core vocabularies for Linked Data (Archived)](Core-vocabularies-for-Linked-Data)
+   * [Vocabularies essential to Solid (Archived)](Vocabularies-essential-to-solid)
+   * [Discover new vocabularies (Archived)](Discover-new-vocabularies)
 
 * **Create**
-   * [Create your own vocabulary](Create-your-own-vocabulary)
+   * [Create your own vocabulary (Archived)](Create-your-own-vocabulary)
