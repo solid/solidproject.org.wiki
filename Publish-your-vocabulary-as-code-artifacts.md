@@ -9,4 +9,4 @@ Disclaimer: The resources described in this page are not publicly available yet,
 
 The content for this page will be available soon.
 
-Next, [use your artifacts in your code]().
+Next, use your artifacts in your code.
