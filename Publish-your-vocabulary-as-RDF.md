@@ -1,6 +1,6 @@
 ---
 
-**_Archived_**: _The following content has been ported from solidproject.org_
+**_This is an Archived Page_**: _The following content has been ported from solidproject.org_
 
 ---
 
@@ -28,7 +28,7 @@ We already chose a w3id identifier for the webcomic vocabulary, so all we need t
 
 ## Vocabulary metadata
 
-We already described some meta that should be attached to a vocabulary when covering [documentation](/developers/vocabularies/create/best-practices#vocab-doc) and versioning. Apart from versioning info and a human-readable description, the [Linked Open Vocabularies](https://lov.linkeddata.es) (a reference for vocabulary publication) recommends to add [additional metadata to a vocabulary](https://lov.linkeddata.es/Recommendations_Vocabulary_Design.pdf):
+We already described some meta that should be attached to a vocabulary when covering [documentation](Vocabulary-building-best-practices#-document-your-vocabulary) and versioning. Apart from versioning info and a human-readable description, the [Linked Open Vocabularies](https://lov.linkeddata.es) (a reference for vocabulary publication) recommends to add [additional metadata to a vocabulary](https://lov.linkeddata.es/Recommendations_Vocabulary_Design.pdf):
 - A [voaf:preferredNamespaceUri](http://purl.org/vocommons/voaf#preferredNamespaceUri) to reference the preferred IRI of the vocabulary, e.g. its permanent IRI as opposed to its versioned ones.
 - A [voaf:preferredNamespacePrefix](http://purl.org/vocommons/voaf#preferredNamespacePrefix) to indicate a short, convenient way of referencing your vocabulary instead of its IRI.
 - A [terms:title](http://purl.org/dc/terms/title) and [terms:description](http://purl.org/dc/terms/description), which play the same role as [rdfs:label](http://www.w3.org/2000/01/rdf-schema#label) and [rdfs:comment](http://www.w3.org/2000/01/rdf-schema#label)
@@ -83,4 +83,4 @@ Here are specific instructions to set up content negotiation on some popular web
 
 You now have all the information you need to publish your vocabulary online in a friendly manner for people and programs who need to read it. 
 
-<!--What about publishing it in a [form that makes it easy to reuse for developers](/developers/vocabularies/publish/artifacts) ?-->
+<!--What about publishing it in a [form that makes it easy to reuse for developers](Publish-your-vocabulary-as-code-artifacts) ?-->
