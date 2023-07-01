@@ -352,4 +352,4 @@ obelisk:heigth a owl:DataProperty ;
 ```
 A reference version of this final vocabulary is available [here](https://solidproject.org/assets/misc/tutorials/quickstart-obelisk.ttl).
 
-You can now use this vocabulary to [describe data for Solid](/developers/vocabularies/use/extended). If you want a more advanced tutorial to create vocabularies, you can learn about [the NeOn methodology](NeOn,-a-vocabulary-creation-methodology).
+You can now use this vocabulary to [describe data for Solid](Describe-data-for-Solid). If you want a more advanced tutorial to create vocabularies, you can learn about [the NeOn methodology](NeOn,-a-vocabulary-creation-methodology).
