@@ -14,9 +14,9 @@ To make things more hands-on, we'll see how [Cleopatra](https://cleopatra.solidc
 - [Quickstart code](Code-with-your-vocabulary): Build a small app using your new vocabulary
 
 2. If you have some more time
-- Before implementing your own vocabulary, you might consider browsing these [best practices for building vocabularies](/developers/vocabularies/create/best-practices)
-- [Extended creation](/developers/vocabularies/create/extended): Let us polish up the quickstart vocabulary to make it look even better by implementing these best practices
-- For a more advanced tutorial, there exist [methodologies for building vocabularies](/developers/vocabularies/create/methodology)
-- [Extended usage](/developers/vocabularies/use/extended): Describe your data and store it in a Solid pod
+- Before implementing your own vocabulary, you might consider browsing these [best practices for building vocabularies](Vocabulary-building-best-practices)
+- [Extended creation](Improve-your-vocabulary): Let us polish up the quickstart vocabulary to make it look even better by implementing these best practices
+- For a more advanced tutorial, there exist [methodologies for building vocabularies](NeOn,-a-vocabulary-creation-methodology)
+- [Extended usage](Describe-data-for-Solid): Describe your data and store it in a Solid pod
 
-Once you have your vocabulary RDF and documentation, the next step is [publishing it](/developers/vocabularies/publish).
+Once you have your vocabulary RDF and documentation, the next step is [publishing it](Publish-your-vocabulary).
