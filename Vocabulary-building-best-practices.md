@@ -48,7 +48,7 @@ The Webcomic ontology aims at describing webcomics, the things they talk about, 
                                foaf:primaryTopic "Webcomics" .
 ```
 
-In the [publication](/developers/vocabularies/publish) tutorial, we'll discuss in more details the important metadata to attach to your vocabulary.
+In the [publication](Publish-your-vocabulary) tutorial, we'll discuss in more details the important metadata to attach to your vocabulary.
 
 ## "Human-friendly" documentation
 
