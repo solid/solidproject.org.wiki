@@ -16,17 +16,17 @@ These vocabularies have a general community support, and they address issues tha
 
 | Frequently Asked Questions | Relevant vocabularies |
 |---|---|
-|I want to talk about social interaction| [as](/developers/vocabularies/well-known/common#as) |
-|I want to talk about licenses| [cc](/developers/vocabularies/well-known/common#cc) |
-|I want to talk about documents' metadata (author, title, etc.)|[dc elements and terms](/developers/vocabularies/well-known/common#dc)|
-|I want to talk about events| [as](/developers/vocabularies/well-known/common#as), [ical](/developers/vocabularies/well-known/common#ical) |
-|I want to talk about people, communities and organizations| [foaf](/developers/vocabularies/well-known/common#foaf), [vcard](/developers/vocabularies/well-known/common#vc), [sioc](/developers/vocabularies/well-known/common#sioc) |
-|I want to talk about places| [geonames](/developers/vocabularies/well-known/common#geonames), [wgs84](/developers/vocabularies/well-known/common#geonames)|
-|I want to describe an online meeting | [meeting](/developers/vocabularies/well-known/common#meeting) |
-|I want to talk about music | [mo](/developers/vocabularies/well-known/common#mo) |
-|I want to describe things that are usually found on web pages| [schema](/developers/vocabularies/well-known/common#schema) |
-|I want to talk about time and timezones |[time](/developers/vocabularies/well-known/common#time), [tzont](/developers/vocabularies/well-known/common#tzont)|
-|I want to track issues and log events| [rlog](/developers/vocabularies/well-known/common#rlog), [wf](/developers/vocabularies/well-known/common#wf)|
+|I want to talk about social interaction| [as](Common-Vocabularies#activity-streams-as) |
+|I want to talk about licenses| [cc](Common-Vocabularies#creative-commons-cc) |
+|I want to talk about documents' metadata (author, title, etc.)|[dc elements and terms](Common-Vocabularies#dublic-core-dc)|
+|I want to talk about events| [as](Common-Vocabularies#activity-streams-as), [ical](Common-Vocabularies#ical) |
+|I want to talk about people, communities and organizations| [foaf](Common-Vocabularies#friend-of-a-friend-foaf), [vcard](Common-Vocabularies#vcard-vc), [sioc](Common-Vocabularies#semantically-interlinked-online-communities-sioc) |
+|I want to talk about places| [geonames](Common-Vocabularies#geonames), [wgs84](Common-Vocabularies#wgs84-coordinates-wgs84_pos)|
+|I want to describe an online meeting | [meeting](Common-Vocabularies#meeting) |
+|I want to talk about music | [mo](Common-Vocabularies#music-ontology-mo) |
+|I want to describe things that are usually found on web pages| [schema](Common-Vocabularies#schemaorg-schema) |
+|I want to talk about time and timezones |[time](Common-Vocabularies#time), [tzont](Common-Vocabularies#timezone-ontology-tzont)|
+|I want to track issues and log events| [rlog](Common-Vocabularies#rdf-logger-rlog), [wf](Common-Vocabularies#workflow-and-issue-tracking-wf)|
 
 # <a id='technical'/> Vocabularies describing technical elements
 
@@ -34,31 +34,31 @@ These vocabularies are tied to technical standard.
 
 |Described element|Vocabulary|
 ---|---
-|X509 Certificates|[cert](/developers/vocabularies/well-known/technical#cert)|
-|HTTP messages| [http](/developers/vocabularies/well-known/technical#http)|
-|HTTP headers| [httph](/developers/vocabularies/well-known/technical#httph)|
-|Linked Data Platform| [ldp](/developers/vocabularies/well-known/technical) |
-|RSS feeds| [rss](/developers/vocabularies/well-known/technical) |
-|XML Schema| [xsd](/developers/vocabularies/well-known/technical#xsd)|
+|X509 Certificates|[cert](Vocabularies-describing-technical-standards#certx509-certificates-cert)|
+|HTTP messages| [http](Vocabularies-describing-technical-standards#http)|
+|HTTP headers| [httph](Vocabularies-describing-technical-standards#http-headers-httph)|
+|Linked Data Platform| [ldp](Vocabularies-describing-technical-standards#linked-data-platform-ldp) |
+|RSS feeds| [rss](Vocabularies-describing-technical-standards) |
+|XML Schema| [xsd](Vocabularies-describing-technical-standards#xml-schema)|
 
 # <a id='core'/> Core vocabularies
 
 These vocabularies are used as building blocks to make the others.
 
-- [Resource Description Framework (rdf)](/developers/vocabularies/well-known/core#rdf)
-- [RDF Schema (rdfs)](/developers/vocabularies/well-known/core#rdfs)
-- [Web Ontology Language (owl)](/developers/vocabularies/well-known/core#owl)
+- [Resource Description Framework (rdf)](Core-vocabularies-for-Linked-Data#-rdf)
+- [RDF Schema (rdfs)](Core-vocabularies-for-Linked-Data#-rdfs)
+- [Web Ontology Language (owl)](Core-vocabularies-for-Linked-Data#-owl)
 
 # <a id='solid'/> Vocabularies essential to Solid
 
 These vocabularies are the ones featured in the Solid standard.
 
-- [Access Control List (acl)](/developers/vocabularies/well-known/solid#acl)
-- [Linked Data Platform (ldp)](/developers/vocabularies/well-known/technical)
-- [Media types (mime)](/developers/vocabularies/well-known/technical#mime)
-- [Solid terms](/developers/vocabularies/well-known/solid#terms)
-- [Workspace](/developers/vocabularies/well-known/solid#space)
-- [POSIX stat](/developers/vocabularies/well-known/solid#posix)
-- [User Interface (ui)](/developers/vocabularies/well-known/solid#ui)
+- [Access Control List (acl)](Vocabularies-essential-to-solid#acl)
+- [Linked Data Platform (ldp)](Vocabularies-describing-technical-standards)
+- [Media types (mime)](Vocabularies-describing-technical-standards#mime)
+- [Solid terms](Vocabularies-essential-to-solid#-solid-terms)
+- [Workspace](Vocabularies-essential-to-solid#-workspace)
+- [POSIX stat](Vocabularies-essential-to-solid#-posix)
+- [User Interface (ui)](Vocabularies-essential-to-solid#-ui-and-forms)
 
 Your application requires a vocabulary that you did not find on this page? Maybe it's out there somewhere. Next, we see how to [discover vocabularies](Discover-new-vocabularies).
