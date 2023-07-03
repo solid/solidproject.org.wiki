@@ -1,4 +1,4 @@
-**Vocabularies** (Archived Page)
+**Vocabularies** (Archived Pages)
 * [Vocabularies Overview (Archived Page)](Vocabularies-Overview)
 
 * **Quickstart**
@@ -25,3 +25,6 @@
    * [Publish your vocabulary as RDF (Archived Page)](Publish-your-vocabulary-as-RDF)
    * [Publish your vocabulary as code artifacts (Archived Page)](Publish-your-vocabulary-as-code-artifacts)
 
+Reverse Proxy Tutorials (Archived Pages)
+* [Using Apache as a Reverse Proxy (Archived Page)](Using-Apache-as-a-reverse-proxy)
+* [Using NGINX as a reverse proxy (Archived Page)](Using-NGINX-as-a-reverse-proxy)
