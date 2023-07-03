@@ -26,5 +26,5 @@
    * [Publish your vocabulary as code artifacts (Archived Page)](Publish-your-vocabulary-as-code-artifacts)
 
 Reverse Proxy Tutorials (Archived Pages)
-* [Using Apache as a Reverse Proxy (Archived Page)](Using-Apache-as-a-reverse-proxy)
+* [Using Apache as a reverse proxy (Archived Page)](Using-Apache-as-a-reverse-proxy)
 * [Using NGINX as a reverse proxy (Archived Page)](Using-NGINX-as-a-reverse-proxy)
