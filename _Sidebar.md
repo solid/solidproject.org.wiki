@@ -28,3 +28,6 @@
 Reverse Proxy Tutorials (Archived Pages)
 * [Using Apache as a reverse proxy (Archived Page)](Using-Apache-as-a-reverse-proxy)
 * [Using NGINX as a reverse proxy (Archived Page)](Using-NGINX-as-a-reverse-proxy)
+
+**Miscellaneous** (Archived Pages)
+* [Funding (Archived Page)](Funding)
